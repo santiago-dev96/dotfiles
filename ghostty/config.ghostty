@@ -1,4 +1,4 @@
-theme = Modus Operandi
-font-family = BlexMono Nerd Font Mono
+theme = Catppuccin Mocha
+font-family = DepartureMono Nerd Font Mono
 font-size = 12
-macos-icon = paper
+macos-icon = chalkboard
