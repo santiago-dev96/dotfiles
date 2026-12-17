@@ -4,7 +4,7 @@ overall = { bg = "#1e1e2e" }
 [mgr]
 cwd = { fg = "#94e2d5" }
 
-find_keyword  = { fg = "#f9e2af", italic = true }
+find_keyword  = { bg = "#f9e2af", fg = "#1e1e2e", italic = true }
 find_position = { fg = "#f5c2e7", bg = "reset", italic = true }
 
 marker_copied   = { fg = "#a6e3a1", bg = "#a6e3a1" }
